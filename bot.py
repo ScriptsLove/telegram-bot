@@ -4,7 +4,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTypes
 
 BOT_TOKEN = os.environ.get('BOT_TOKEN')  # We’ll set this in Railway
-TOPIC_ID = 0  # We'll get the topic ID later
+TOPIC_ID = 628  # We'll get the topic ID later
 
 arabic = re.compile(r'[\u0600-\u06FF]')
 
